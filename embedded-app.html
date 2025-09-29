@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Embedded Application</title>
+    <link rel="stylesheet" href="css/embedded.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="app-logo">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="7" height="7"></rect>
+                    <rect x="14" y="3" width="7" height="7"></rect>
+                    <rect x="14" y="14" width="7" height="7"></rect>
+                    <rect x="3" y="14" width="7" height="7"></rect>
+                </svg>
+                <span>Embedded App</span>
+            </div>
+            <div class="user-section" id="userSection">
+                <span class="auth-status">Not Authenticated</span>
+            </div>
+        </header>
+
+        <main class="app-main">
+            <div class="welcome-section">
+                <h1>Welcome to the Embedded Application</h1>
+                <div class="status-card">
+                    <div class="status-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M12 2L2 7v10c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-10-5z"></path>
+                        </svg>
+                    </div>
+                    <div class="status-content">
+                        <h2>Authentication Required</h2>
+                        <p>This is a placeholder for the embedded application. Authentication will be implemented in Phase 2.</p>
+                        <div class="placeholder-info">
+                            <div class="info-item">
+                                <span class="info-label">Status:</span>
+                                <span class="info-value">Awaiting Authentication</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Environment:</span>
+                                <span class="info-value">Development</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Frame Origin:</span>
+                                <span class="info-value" id="frameOrigin">Unknown</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+
+        <footer class="app-footer">
+            <p>Embedded Application v1.0 - Phase 1 (No Authentication)</p>
+        </footer>
+    </div>
+
+    <script src="js/auth-config.js"></script>
+    <script src="js/embedded.js"></script>
+</body>
+</html>
